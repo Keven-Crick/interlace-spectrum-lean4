@@ -1,0 +1,5 @@
+name = "InterlaceConjecture"
+defaultTargets = ["InterlaceConjecture"]
+[[lean_lib]]
+name = "InterlaceConjecture"
+globs = ["InterlaceConjecture.+"]

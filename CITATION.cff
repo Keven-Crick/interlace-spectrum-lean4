@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this manuscript or Lean 4 formalization, please cite it as below, and cite Li and Yan (arXiv:2612.28130) and Arratia, Bollobás, and Sorkin (2004)."
+type: software
+title: "The Arratia-Bollobás-Sorkin Interlace Spectrum and the Largest Missing Value Below One Third"
+version: "1.0.0"
+date-released: "2026-12-18"
+license: Apache-2.0
+authors:
+  - family-names: "Crick"
+    given-names: "Keven"
+    email: "kevencrick@icloud.com"
+    orcid: "https://orcid.org/0009-0005-1705-5205"
+    affiliation: "Independent Researcher"
+keywords:
+  - "interlace polynomial"
+  - "Lean 4"
+  - "formal verification"
+  - "binary rank"
+  - "principal submatrices"
+  - "circle graphs"
+  - "Jacobsthal numbers"
+references:
+  - type: article
+    title: "A proof of the Arratia-Bollobás-Sorkin conjecture on the interlace polynomial"
+    authors:
+      - family-names: "Li"
+        given-names: "Dongxu"
+      - family-names: "Yan"
+        given-names: "Qi"
+    identifiers:
+      - type: other
+        value: "arXiv:2612.28130"
+    year: 2026

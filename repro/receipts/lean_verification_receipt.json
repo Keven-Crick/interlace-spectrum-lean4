@@ -1,0 +1,77 @@
+{
+  "schema": "interlace_spectrum.lean_verification_receipt.v1",
+  "verdict": "PASS",
+  "exit_code": 0,
+  "lean_version": "4.37.0",
+  "lean_commit": "8ace68f13a4e75a6379035dc8cb6366221ca8c1d",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "forbidden_tokens_in_code": [],
+  "nonstandard_axioms": [],
+  "audited_declarations": 37,
+  "total_modules": 23,
+  "total_lines": 5618,
+  "total_theorems": 328,
+  "modules": [
+    {"path": "InterlaceConjecture/Attain.lean", "sha256": "87707f7e5310f3e190c701ef2faa9a822b3788200167065fd729d59660e1d3b3"},
+    {"path": "InterlaceConjecture/AttainFloor.lean", "sha256": "111ee8368277548a1f9cfd06be12ac7f9cedf3b1c7e996d5fd141279ae903342"},
+    {"path": "InterlaceConjecture/AttainSpectrum.lean", "sha256": "61492d75b77843c4e8e220181bf90cf319012b78bc0569b38606bdbcf52d610b"},
+    {"path": "InterlaceConjecture/Average.lean", "sha256": "94b01898acc44621676e7262daf9be719a2151b511340c7e6fd2a10a570d7e56"},
+    {"path": "InterlaceConjecture/Base.lean", "sha256": "6f84aa6d0223717bb6d962f7aab437a50b1f6a28294cfebe66a5faf17bdcfaba"},
+    {"path": "InterlaceConjecture/Bonus.lean", "sha256": "85d932b0de940f0c8eb63b622826ffb189a616eb0a70d8255ef7c0e7d5aaeca7"},
+    {"path": "InterlaceConjecture/Bridge.lean", "sha256": "445612c6b71772ab279090b74fc7205f8d2bc26810e1981d56bf6769c677ded2"},
+    {"path": "InterlaceConjecture/Character.lean", "sha256": "0f1a8505e2ce4f220f42997bc3d5cc19e4babcb5ad02fa04f56d46c7073175e2"},
+    {"path": "InterlaceConjecture/Degree.lean", "sha256": "1fd9580540d1e41aaf3d78fe5ae3d79694ee72488d14e4a47f26e57669334481"},
+    {"path": "InterlaceConjecture/Equality.lean", "sha256": "9bf7222bba29ee1421a7294df092cc0b69ff637fda774cce3fd859228e7e8d81"},
+    {"path": "InterlaceConjecture/Even.lean", "sha256": "5e20e4340665231a5833498f0aacd8e0c6218f26d9c691201b01f7b66c87a36f"},
+    {"path": "InterlaceConjecture/Fast.lean", "sha256": "c88953f67e28a3dee75bfa0d7ff51c9c708a8bea05e7e98214624ae089786c77"},
+    {"path": "InterlaceConjecture/FiniteChecks.lean", "sha256": "ff1d17c3305e473ff624761a1f764f40faf91d9985f6a2d19adcdb57c847f952"},
+    {"path": "InterlaceConjecture/FixedRank.lean", "sha256": "f789dcf9b8505a52535f6664da0ea9818c103a28a389ba6d52e8da50c29b3e05"},
+    {"path": "InterlaceConjecture/Pair.lean", "sha256": "e6e846cc533ca54040a0b009e966047670072f34d01cbc7527ccbaf528a80df7"},
+    {"path": "InterlaceConjecture/Rank.lean", "sha256": "23fe3bec2384542f8917c0314c99128e962645b328f5e6c13a45b7f1acdf0454"},
+    {"path": "InterlaceConjecture/RankPoly.lean", "sha256": "78496dd44346665300b16a8527b9d4b09b2f0896a514c713d54d2beb7fd88089"},
+    {"path": "InterlaceConjecture/Regular.lean", "sha256": "0c9c390f8e4b0a5171d14f6adfe706430e2dc9aa075fe140425e58a6f00f7a98"},
+    {"path": "InterlaceConjecture/RegularConverse.lean", "sha256": "0e9d3857ebb4e3b682739be0d843811f2c93b0f8ad95d3e879bb1ace1b467a97"},
+    {"path": "InterlaceConjecture/Slices.lean", "sha256": "d40579f561e701e2043f078a2ddc770abee9e7c7f24dab97e61313bcbd18d59a"},
+    {"path": "InterlaceConjecture/Solution.lean", "sha256": "76f53d85176c756d73be080a097ec6afc94a2360cbca7dc8347d0ec6522775e0"},
+    {"path": "InterlaceConjecture/Spectrum.lean", "sha256": "bfb88673c66f453d00b6e1cd12133e119bf5e09d00452e606f689d8440e4effb"},
+    {"path": "InterlaceConjecture/Sums.lean", "sha256": "71b613898af46c4410145ff6d4858efd046d85a60bbd7b9654206101d18efc21"}
+  ],
+  "architecture_confirmations": [
+    {
+      "arch": "x86_64-unknown-linux-gnu",
+      "lake_build_exit": 0,
+      "leanchecker_fresh_exit": 0,
+      "errors": 0,
+      "warnings": 0,
+      "verdict": "PASS"
+    },
+    {
+      "arch": "aarch64-unknown-linux-gnu",
+      "lake_build_exit": 0,
+      "leanchecker_fresh_exit": 0,
+      "errors": 0,
+      "warnings": 0,
+      "verdict": "PASS"
+    }
+  ],
+  "anti_vacuity_audit": {
+    "false_statement_variants_killed": 16,
+    "false_statement_variants_total": 16,
+    "broad_mutants_total": 800,
+    "broad_mutants_killed": 757,
+    "broad_mutants_syntax_invalid": 2,
+    "broad_mutants_survived_classified": 41,
+    "broad_survivors_breakdown": {
+      "equivalent_or_weaker_true": 12,
+      "unused_hypotheses": 2,
+      "base_module_defs_single_module_uncovered": 27
+    },
+    "base_cross_module_full_rebuild_killed": 19,
+    "base_cross_module_full_rebuild_total": 19,
+    "untriaged_falsifying_alarms": 0
+  }
+}

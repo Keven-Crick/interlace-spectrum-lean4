@@ -1,0 +1,24 @@
+{
+  "title": "The Arratia-Bollobás-Sorkin Interlace Spectrum and the Largest Missing Value Below One Third",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Version 1.0.0. A pure-core Lean 4.37.0 formalization (Init only, zero Mathlib, zero sorry, zero native_decide; 23 modules, 5,618 lines, 328 theorems) of the main results of Dongxu Li and Qi Yan (arXiv:2612.28130v1, A proof of the Arratia-Bollobás-Sorkin conjecture on the interlace polynomial): the values of q_G(1) above 2^n/3 are exactly (2^n + 2^(n-r))/3 for odd 1 <= r <= n, settling the Arratia-Bollobás-Sorkin conjecture with stabilization at n = 2k - 1, together with the rank bound, equality characterization, five-cycle obstruction, and Corollary 12. It also proves one extension not stated in arXiv:2612.28130 (priority is unassessed): ABS.Gap.first_hole, establishing that for every n >= 8 the largest missing positive integer below 2^n/3 is J_n - 2 (where J_n is the n-th Jacobsthal number) while every integer strictly between J_n - 2 and 2^n/3 is attained by a circle graph. All 37 audited declarations pass lake build (0 warnings) and lake env leanchecker --fresh identically on x86_64 and aarch64 using strictly standard axioms {propext, Classical.choice, Quot.sound}, backed by 16/16 rejected false-statement variants, 800 automated declaration mutants (757 killed, 2 syntactically invalid, 41 classified survivors, 0 untriaged falsifying alarms), 19/19 cross-module Base-definition mutants killed by full rebuilds, and exhaustive graph enumeration through order 8 plus all even graphs of order 9. The mathematics of arXiv:2612.28130 is due to Li and Yan; the conjecture is due to Arratia, Bollobás, and Sorkin. The identification of the nonsingular-principal-submatrix count with the interlace polynomial uses the cited expansion q_G(1+t) = sum_S t^nu(A[S]) (Arratia-Bollobás-Sorkin, Combinatorica 24 (2004), Corollary 10), which is taken as a definition and not formalized.",
+  "creators": [
+    {
+      "name": "Crick, Keven",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0005-1705-5205"
+    }
+  ],
+  "keywords": [
+    "interlace polynomial",
+    "Lean 4",
+    "formal verification",
+    "binary rank",
+    "principal submatrices",
+    "circle graphs",
+    "Jacobsthal numbers"
+  ],
+  "license": "apache-2.0",
+  "access_right": "open"
+}

@@ -1,0 +1,33 @@
+\begin{thebibliography}{1}
+
+\bibitem{abs2004jctb}
+Richard Arratia, B{\'e}la Bollob{\'a}s, and Gregory~B. Sorkin.
+\newblock The interlace polynomial of a graph.
+\newblock {\em Journal of Combinatorial Theory, Series B}, 92(2):199--233,
+  2004.
+
+\bibitem{abs2004comb}
+Richard Arratia, B{\'e}la Bollob{\'a}s, and Gregory~B. Sorkin.
+\newblock A two-variable interlace polynomial.
+\newblock {\em Combinatorica}, 24(4):567--584, 2004.
+
+\bibitem{moura2021lean4}
+Leonardo de~Moura and Sebastian Ullrich.
+\newblock The {Lean~4} theorem prover and programming language.
+\newblock In {\em Automated Deduction -- CADE 28}, Lecture Notes in Computer
+  Science, pages 625--635. Springer, 2021.
+
+\bibitem{feng2027disc}
+Ruiqing Feng, Xia Guo, and Qi~Yan.
+\newblock Recurrence and coefficient inequality for the partial {Petrial}
+  polynomial of graphs.
+\newblock {\em Discrete Mathematics}, 350:115454, 2027.
+
+\bibitem{liyan2026}
+Dongxu Li and Qi~Yan.
+\newblock A proof of the {Arratia--Bollob\'as--Sorkin} conjecture on the
+  interlace polynomial.
+\newblock arXiv:2612.28130, \url{https://arxiv.org/abs/2612.28130}, December
+  2026.
+
+\end{thebibliography}
