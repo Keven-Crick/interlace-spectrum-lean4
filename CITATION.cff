@@ -4,6 +4,7 @@ type: software
 title: "The Arratia-Bollobás-Sorkin Interlace Spectrum and the Largest Missing Value Below One Third"
 version: "1.0.0"
 date-released: "2026-12-18"
+doi: "10.5281/zenodo.25390478"
 license: Apache-2.0
 authors:
   - family-names: "Crick"

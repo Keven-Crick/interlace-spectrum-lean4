@@ -1,5 +1,7 @@
 # The Arratia–Bollobás–Sorkin interlace spectrum and the largest missing value below one third
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25390478.svg)](https://doi.org/10.5281/zenodo.25390478) · **Zenodo (PDF + archive):** [10.5281/zenodo.25390478](https://zenodo.org/records/25390478) (Concept DOI: [10.5281/zenodo.25390477](https://doi.org/10.5281/zenodo.25390477)) · **Writeup:** [kevencrick.com/p/interlace-spectrum-lean4/](https://kevencrick.com/p/interlace-spectrum-lean4/)
+
 A Lean 4 formalization, with no dependencies beyond Lean core (`Init`), of the results of Dongxu Li and Qi Yan in *A proof of the Arratia-Bollobás-Sorkin conjecture on the interlace polynomial* (arXiv:2612.28130v1). Their paper resolves a conjecture of Richard Arratia, Béla Bollobás and Gregory B. Sorkin (*The interlace polynomial of a graph*, J. Combin. Theory Ser. B 92 (2004) 199–233). It also contains one additional result: the largest missing value below one third.
 
 **Author of the formalization:** Keven Crick (ORCID 0009-0005-1705-5205).
