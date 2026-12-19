@@ -29,6 +29,7 @@ The single theorem of record is `ABS.interlace` in `InterlaceConjecture/Solution
   - Every integer m with J_n − 2 < m < 2^n/3 occurs for a circle graph.
   - So J_n − 2 is the largest missing positive integer below 2^n/3. For example, it is 83 at n = 8, 169 at n = 9 and 339 at n = 10.
   - The proof is in `checks/SpectrumNote.md`.
+  - **Starting point and prior data.** The bound q ≤ J_n − 2 for r = n odd already appears in Li–Yan's proof of Corollary 12 ("parity gives q_G(1) ≤ J_n − 2"); the new content here is that the value J_n − 2 is never attained for n ≥ 8, together with attainment of everything above it. Danielsen and Parker (*Interlace Polynomials: Enumeration, Unimodality, and Connections to Codes*, arXiv:0804.2576, 2008) enumerated the interlace polynomials of all graphs of order up to 12 (public database); that enumeration is prior data covering a larger range than the census described below. They do not state the value gaps.
 
 Every count and equality is stated over the natural numbers with denominators cleared. For example, "below 2^n/3" is written 3m < 2^n.
 
@@ -67,7 +68,7 @@ Apache-2.0 (see `LICENSE`).
 
 ## How to cite
 
-Keven Crick, *The Arratia–Bollobás–Sorkin interlace spectrum and the largest missing value below one third* (Lean 4 formalization), 2026. Please also cite D. Li and Q. Yan, arXiv:2612.28130.
+Keven Crick, *The Arratia–Bollobás–Sorkin interlace spectrum and the largest missing value below one third* (Lean 4 formalization), 2026. Please also cite D. Li and Q. Yan, arXiv:2612.28130. See also L. E. Danielsen and M. G. Parker, arXiv:0804.2576, for the enumeration of interlace polynomials up to order 12.
 
 ---
 

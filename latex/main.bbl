@@ -11,6 +11,12 @@ Richard Arratia, B{\'e}la Bollob{\'a}s, and Gregory~B. Sorkin.
 \newblock A two-variable interlace polynomial.
 \newblock {\em Combinatorica}, 24(4):567--584, 2004.
 
+\bibitem{danielsen2008}
+Lars~Eirik Danielsen and Matthew~G. Parker.
+\newblock Interlace polynomials: Enumeration, unimodality, and connections to
+  codes.
+\newblock arXiv:0804.2576, 2008.
+
 \bibitem{moura2021lean4}
 Leonardo de~Moura and Sebastian Ullrich.
 \newblock The {Lean~4} theorem prover and programming language.
